@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 7 implemented only, 41 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 8 implemented only, 40 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -55,7 +55,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 7 implemented only
 | ARP Table Exhaustion | Exhausting the ARP table | P2 | 🧪 Tested |
 | Proxy ARP Abuse | Abusing proxy ARP responses | P2 | 🧪 Tested |
 | ARP-Based Gateway Impersonation | Impersonating the default gateway | P1 | 🧪 Tested |
-| ARP Inspection Evasion | Attempts to evade Dynamic ARP Inspection | P3 | 📋 To implement |
+| ARP Inspection Evasion | Attempts to evade Dynamic ARP Inspection | P3 | 🔨 Implemented |
 
 ### VLAN & IEEE 802.1Q (10)
 

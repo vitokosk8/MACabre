@@ -58,7 +58,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='ARP Table Exhaustion', description='Exhausting the ARP table', priority='P2', status=Status.TESTED),
             Technique(name='Proxy ARP Abuse', description='Abusing proxy ARP responses', priority='P2', status=Status.TESTED),
             Technique(name='ARP-Based Gateway Impersonation', description='Impersonating the default gateway', priority='P1', status=Status.TESTED),
-            Technique(name='ARP Inspection Evasion', description='Attempts to evade Dynamic ARP Inspection', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='ARP Inspection Evasion', description='Attempts to evade Dynamic ARP Inspection', priority='P3', status=Status.IMPLEMENTED),
         ),
     ),
     Family(
