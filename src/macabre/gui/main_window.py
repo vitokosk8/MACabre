@@ -68,6 +68,7 @@ from macabre.gui.mac_spoofing_panel import MacSpoofingPanel
 from macabre.gui.dtp_audit_panel import DtpAuditPanel
 from macabre.gui.mab_bypass_panel import MabBypassPanel
 from macabre.gui.arp_table_exhaustion_panel import ArpTableExhaustionPanel
+from macabre.gui.arp_inspection_evasion_panel import ArpInspectionEvasionPanel
 from macabre.gui.proxy_arp_abuse_panel import ProxyArpAbusePanel
 from macabre.gui.mac_move_panel import MacMovePanel
 from macabre.gui.unknown_unicast_flooding_panel import UnknownUnicastFloodingPanel
@@ -120,6 +121,7 @@ PANELS = {
     "MAC Address Spoofing": MacSpoofingPanel,
     "MAC Cloning": MacCloningPanel,
     "ARP Spoofing": ArpSpoofingPanel,
+    "ARP Inspection Evasion": ArpInspectionEvasionPanel,
     "ARP Cache Poisoning": ArpPoisoningPanel,
     "Gratuitous ARP Spoofing": GratuitousArpPanel,
     "ARP Request Flooding": ArpRequestFloodingPanel,
