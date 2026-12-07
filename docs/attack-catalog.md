@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 6 implemented only, 42 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 7 implemented only, 41 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -66,7 +66,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 6 implemented only
 | Double-Tagging | Double 802.1Q tag insertion | P1 | 🧪 Tested |
 | Native VLAN Abuse | Exploiting the native VLAN | P1 | 🧪 Tested |
 | VLAN Tag Injection | Injecting tagged frames | P1 | 🧪 Tested |
-| VLAN Translation Abuse | Abusing VLAN translation | P3 | 📋 To implement |
+| VLAN Translation Abuse | Abusing VLAN translation | P3 | 🔨 Implemented |
 | QinQ / VLAN Stacking Abuse | Manipulating 802.1ad tags | P2 | 🧪 Tested |
 | VLAN Pruning Abuse | Exploiting VLAN propagation | P2 | 📋 To implement |
 | Private VLAN Isolation Bypass | Bypassing private VLAN isolation | P2 | 🧪 Tested |

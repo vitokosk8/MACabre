@@ -69,7 +69,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='Double-Tagging', description='Double 802.1Q tag insertion', priority='P1', status=Status.TESTED),
             Technique(name='Native VLAN Abuse', description='Exploiting the native VLAN', priority='P1', status=Status.TESTED),
             Technique(name='VLAN Tag Injection', description='Injecting tagged frames', priority='P1', status=Status.TESTED),
-            Technique(name='VLAN Translation Abuse', description='Abusing VLAN translation', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='VLAN Translation Abuse', description='Abusing VLAN translation', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='QinQ / VLAN Stacking Abuse', description='Manipulating 802.1ad tags', priority='P2', status=Status.TESTED),
             Technique(name='VLAN Pruning Abuse', description='Exploiting VLAN propagation', priority='P2', status=Status.TO_IMPLEMENT),
             Technique(name='Private VLAN Isolation Bypass', description='Bypassing private VLAN isolation', priority='P2', status=Status.TESTED),
