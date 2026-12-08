@@ -31,6 +31,19 @@ The attacker sends BPDUs that carry a region identity and a mapping. If a switch
 - BPDU Guard on edge ports.
 - Monitoring of region digest mismatches.
 
+## Implementation
+
+- Module: `src/macabre/attacks/mst_region_spoofing.py`, panel `MST Region Spoofing`.
+- MST BPDUs (IEEE 802.1Q clause 13, version 3, type 0x02) to the STP group address, from the port under test. The region name (up to 32 bytes), revision level and 16-byte configuration digest are the values the operator gives. The body is 102 bytes with no MSTI records.
+- The module does not compute the digest from a VLAN-to-instance mapping. The digest is an input, so the audit chooses which value to test.
+- Unit tests: `tests/test_mst_region_spoofing.py` (18 tests, including the configuration identifier layout and the version 3 length field).
+
+## Lab validation
+
+`scripts/lab/mst_region_spoofing_lab.sh` sends two MST BPDUs for region LAB-REGION, revision 5, over a direct veth link to a receiver, and checks that the name, revision and digest arrive unchanged. A bridge is not used, because the Linux bridge does not forward the STP group address. Exit 1 is the only outcome on this topology: it proves delivery of the fields, not region acceptance. The lab has not been run yet.
+
+Not tested: any switch's region check, the instance a VLAN is placed in, or the digest computed from a real mapping. The Linux kernel does not run MSTP.
+
 ## Related
 
 The other techniques in this family are listed in the [family index](README.md).

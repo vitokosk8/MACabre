@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 10 implemented only, 38 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 11 implemented only, 37 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -87,7 +87,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 10 implemented onl
 | STP Loop Induction | Inducing Layer 2 loops | P2 | 🧪 Tested |
 | BPDU Guard Trigger Abuse | Triggering port shutdowns through BPDU Guard | P2 | 🧪 Tested |
 | RSTP Proposal/Agreement Abuse | Manipulating RSTP convergence | P3 | 🔨 Implemented |
-| MST Region Spoofing | Spoofing MST region parameters | P3 | 📋 To implement |
+| MST Region Spoofing | Spoofing MST region parameters | P3 | 🔨 Implemented |
 
 ### DHCPv4 & DHCPv6 (13)
 
