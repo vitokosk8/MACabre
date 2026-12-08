@@ -89,7 +89,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='STP Priority Manipulation', description='Altering bridge priorities', priority='P2', status=Status.TESTED),
             Technique(name='STP Loop Induction', description='Inducing Layer 2 loops', priority='P2', status=Status.TESTED),
             Technique(name='BPDU Guard Trigger Abuse', description='Triggering port shutdowns through BPDU Guard', priority='P2', status=Status.TESTED),
-            Technique(name='RSTP Proposal/Agreement Abuse', description='Manipulating RSTP convergence', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='RSTP Proposal/Agreement Abuse', description='Manipulating RSTP convergence', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='MST Region Spoofing', description='Spoofing MST region parameters', priority='P3', status=Status.TO_IMPLEMENT),
         ),
     ),
