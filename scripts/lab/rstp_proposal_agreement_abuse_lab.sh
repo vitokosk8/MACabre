@@ -82,7 +82,7 @@ ip netns exec attacker ip link set h-att up
 cat > "$WORK/classify.py" <<'EOF'
 import sys
 from collections import Counter
-from scapy.all import Ether, Raw, sniff
+from scapy.all import sniff
 
 wait = float(sys.argv[1])
 seen = Counter()
@@ -105,10 +105,12 @@ def kind(frame):
     return None
 
 def got(frame):
-    if frame.haslayer(Ether) and frame[Ether].dst.lower() == "01:80:c2:00:00:00":
-        name = kind(frame)
-        if name:
-            seen[name] += 1
+    # Read the raw bytes: a received 802.3 frame may dissect as Dot3, not Ether.
+    if bytes(frame)[0:6] != bytes.fromhex("0180c2000000"):
+        return
+    name = kind(frame)
+    if name:
+        seen[name] += 1
 
 sniff(iface="h-rcv", prn=got, store=False, timeout=wait)
 for name in ("proposal", "agreement"):
