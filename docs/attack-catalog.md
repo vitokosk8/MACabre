@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 8 implemented only, 40 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 9 implemented only, 39 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -70,7 +70,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 8 implemented only
 | QinQ / VLAN Stacking Abuse | Manipulating 802.1ad tags | P2 | 🧪 Tested |
 | VLAN Pruning Abuse | Exploiting VLAN propagation | P2 | 📋 To implement |
 | Private VLAN Isolation Bypass | Bypassing private VLAN isolation | P2 | 🧪 Tested |
-| VLAN ID Exhaustion | Exhausting VLAN resources | P3 | 📋 To implement |
+| VLAN ID Exhaustion | Exhausting VLAN resources | P3 | 🔨 Implemented |
 
 ### Spanning Tree (STP / RSTP / MSTP / PVST+) (12)
 
