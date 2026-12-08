@@ -55,6 +55,7 @@ from macabre.gui.native_vlan_panel import NativeVlanPanel
 from macabre.gui.vlan_tag_injection_panel import VlanTagInjectionPanel
 from macabre.gui.vlan_translation_abuse_panel import VlanTranslationAbusePanel
 from macabre.gui.vlan_id_exhaustion_panel import VlanIdExhaustionPanel
+from macabre.gui.rstp_proposal_agreement_abuse_panel import RstpProposalAgreementAbusePanel
 from macabre.gui.vlan_hopping_panel import VlanHoppingPanel
 from macabre.gui.arp_request_flooding_panel import ArpRequestFloodingPanel
 from macabre.gui.arp_poisoning_panel import ArpPoisoningPanel
@@ -135,6 +136,7 @@ PANELS = {
     "VLAN Tag Injection": VlanTagInjectionPanel,
     "VLAN Translation Abuse": VlanTranslationAbusePanel,
     "VLAN ID Exhaustion": VlanIdExhaustionPanel,
+    "RSTP Proposal/Agreement Abuse": RstpProposalAgreementAbusePanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,
