@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 14 implemented only, 34 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 15 implemented only, 33 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -134,7 +134,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 14 implemented onl
 | EAPOL Replay | Replaying captured authentication exchanges | P2 | 🧪 Tested |
 | 802.1X Identity Spoofing | Spoofing client identity | P2 | 🧪 Tested |
 | EAP Downgrade / Weak Method Abuse | Exploiting weak authentication methods | P3 | 🔨 Implemented |
-| EAP Relay / Evil Authenticator | Relay or rogue authenticator | P3 | 📋 To implement |
+| EAP Relay / Evil Authenticator | Relay or rogue authenticator | P3 | 🔨 Implemented |
 | MAB Bypass / MAC Spoofing | Abusing MAC-based authentication | P1 | 🧪 Tested |
 | Unauthorized Mini-Switch / Hub | Connecting several clients to one access port | P2 | 🧪 Tested |
 | Post-Authentication Session Hijacking | Abusing an already authorized session | P3 | 📋 To implement |
