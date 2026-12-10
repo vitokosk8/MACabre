@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 15 implemented only, 33 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 16 implemented only, 32 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -138,7 +138,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 15 implemented onl
 | MAB Bypass / MAC Spoofing | Abusing MAC-based authentication | P1 | 🧪 Tested |
 | Unauthorized Mini-Switch / Hub | Connecting several clients to one access port | P2 | 🧪 Tested |
 | Post-Authentication Session Hijacking | Abusing an already authorized session | P3 | 📋 To implement |
-| NAC VLAN Assignment Abuse | Manipulating authorization VLAN assignment | P3 | 📋 To implement |
+| NAC VLAN Assignment Abuse | Manipulating authorization VLAN assignment | P3 | 🔨 Implemented |
 
 ### Discovery & Management Protocols (13)
 
