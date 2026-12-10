@@ -159,7 +159,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='DTP Negotiation Abuse', description='Improper trunk negotiation', priority='P1', status=Status.IMPLEMENTED),
             Technique(name='UDLD Spoofing', description='Manipulating unidirectional link detection', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='Ethernet OAM Spoofing', description='Spoofing IEEE 802.3ah messages', priority='P3', status=Status.IMPLEMENTED),
-            Technique(name='CFM / 802.1ag Spoofing', description='Manipulating connectivity fault management messages', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='CFM / 802.1ag Spoofing', description='Manipulating connectivity fault management messages', priority='P3', status=Status.IMPLEMENTED),
         ),
     ),
     Family(
