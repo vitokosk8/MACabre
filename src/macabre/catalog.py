@@ -192,7 +192,7 @@ FAMILIES: tuple[Family, ...] = (
         techniques=(
             Technique(name='MKA Peer Impersonation', description='Impersonating MKA participants', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='MKA Negotiation Disruption', description='Disrupting key agreement', priority='P3', status=Status.TO_IMPLEMENT),
-            Technique(name='MACsec Replay / PN Abuse', description='Testing anti-replay protection and packet numbers', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='MACsec Replay / PN Abuse', description='Testing anti-replay protection and packet numbers', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='MACsec Downgrade / Fail-Open Abuse', description='Exploiting permissive configurations', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='MACsec Key Rotation Disruption', description='Interfering with key rotation', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='MACsec SCI Spoofing', description='Spoofing secure channel identifiers', priority='P3', status=Status.IMPLEMENTED),

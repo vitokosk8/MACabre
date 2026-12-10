@@ -67,6 +67,7 @@ from macabre.gui.udld_spoofing_panel import UdldSpoofingPanel
 from macabre.gui.ethernet_oam_spoofing_panel import EthernetOamSpoofingPanel
 from macabre.gui.cfm_802_1ag_spoofing_panel import Cfm8021agSpoofingPanel
 from macabre.gui.g8032_erps_control_spoofing_panel import G8032ErpsControlSpoofingPanel
+from macabre.gui.macsec_replay_pn_abuse_panel import MacsecReplayPnAbusePanel
 from macabre.gui.macsec_sci_spoofing_panel import MacsecSciSpoofingPanel
 from macabre.gui.pagp_spoofing_panel import PagpSpoofingPanel
 from macabre.gui.vlan_hopping_panel import VlanHoppingPanel
@@ -163,6 +164,7 @@ PANELS = {
     "PAgP Spoofing": PagpSpoofingPanel,
     "G.8032 ERPS Control Spoofing": G8032ErpsControlSpoofingPanel,
     "MACsec SCI Spoofing": MacsecSciSpoofingPanel,
+    "MACsec Replay / PN Abuse": MacsecReplayPnAbusePanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,
