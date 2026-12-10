@@ -64,6 +64,7 @@ from macabre.gui.eap_evil_authenticator_panel import EapEvilAuthenticatorPanel
 from macabre.gui.nac_vlan_assignment_abuse_panel import NacVlanAssignmentAbusePanel
 from macabre.gui.post_authentication_session_hijacking_panel import PostAuthenticationSessionHijackingPanel
 from macabre.gui.udld_spoofing_panel import UdldSpoofingPanel
+from macabre.gui.ethernet_oam_spoofing_panel import EthernetOamSpoofingPanel
 from macabre.gui.vlan_hopping_panel import VlanHoppingPanel
 from macabre.gui.arp_request_flooding_panel import ArpRequestFloodingPanel
 from macabre.gui.arp_poisoning_panel import ArpPoisoningPanel
@@ -153,6 +154,7 @@ PANELS = {
     "NAC VLAN Assignment Abuse": NacVlanAssignmentAbusePanel,
     "Post-Authentication Session Hijacking": PostAuthenticationSessionHijackingPanel,
     "UDLD Spoofing": UdldSpoofingPanel,
+    "Ethernet OAM Spoofing": EthernetOamSpoofingPanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,
