@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 17 implemented only, 31 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 18 implemented only, 30 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -154,7 +154,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 17 implemented onl
 | VTP Spoofing | Spoofing VTP advertisements | P2 | 📋 To implement |
 | VTP Revision Abuse | Manipulating VLAN database revisions | P2 | 📋 To implement |
 | DTP Negotiation Abuse | Improper trunk negotiation | P1 | 🔨 Implemented |
-| UDLD Spoofing | Manipulating unidirectional link detection | P3 | 📋 To implement |
+| UDLD Spoofing | Manipulating unidirectional link detection | P3 | 🔨 Implemented |
 | Ethernet OAM Spoofing | Spoofing IEEE 802.3ah messages | P3 | 📋 To implement |
 | CFM / 802.1ag Spoofing | Manipulating connectivity fault management messages | P3 | 📋 To implement |
 
