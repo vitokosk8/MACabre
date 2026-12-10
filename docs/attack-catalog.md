@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 22 implemented only, 26 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 23 implemented only, 25 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -192,7 +192,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 22 implemented onl
 | MACsec Replay / PN Abuse | Testing anti-replay protection and packet numbers | P3 | 📋 To implement |
 | MACsec Downgrade / Fail-Open Abuse | Exploiting permissive configurations | P3 | 📋 To implement |
 | MACsec Key Rotation Disruption | Interfering with key rotation | P3 | 📋 To implement |
-| MACsec SCI Spoofing | Spoofing secure channel identifiers | P3 | 📋 To implement |
+| MACsec SCI Spoofing | Spoofing secure channel identifiers | P3 | 🔨 Implemented |
 
 ### Carrier Ethernet & Data Center (10)
 
