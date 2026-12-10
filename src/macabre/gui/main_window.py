@@ -60,6 +60,7 @@ from macabre.gui.mst_region_spoofing_panel import MstRegionSpoofingPanel
 from macabre.gui.dhcp_snooping_binding_abuse_panel import DhcpSnoopingBindingAbusePanel
 from macabre.gui.ipv6_ra_guard_evasion_panel import RaGuardEvasionPanel
 from macabre.gui.eap_downgrade_weak_method_panel import EapDowngradePanel
+from macabre.gui.eap_evil_authenticator_panel import EapEvilAuthenticatorPanel
 from macabre.gui.vlan_hopping_panel import VlanHoppingPanel
 from macabre.gui.arp_request_flooding_panel import ArpRequestFloodingPanel
 from macabre.gui.arp_poisoning_panel import ArpPoisoningPanel
@@ -145,6 +146,7 @@ PANELS = {
     "DHCP Snooping Binding Abuse": DhcpSnoopingBindingAbusePanel,
     "IPv6 RA Guard Evasion": RaGuardEvasionPanel,
     "EAP Downgrade / Weak Method Abuse": EapDowngradePanel,
+    "EAP Relay / Evil Authenticator": EapEvilAuthenticatorPanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,

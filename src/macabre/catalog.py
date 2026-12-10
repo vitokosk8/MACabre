@@ -137,7 +137,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='EAPOL Replay', description='Replaying captured authentication exchanges', priority='P2', status=Status.TESTED),
             Technique(name='802.1X Identity Spoofing', description='Spoofing client identity', priority='P2', status=Status.TESTED),
             Technique(name='EAP Downgrade / Weak Method Abuse', description='Exploiting weak authentication methods', priority='P3', status=Status.IMPLEMENTED),
-            Technique(name='EAP Relay / Evil Authenticator', description='Relay or rogue authenticator', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='EAP Relay / Evil Authenticator', description='Relay or rogue authenticator', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='MAB Bypass / MAC Spoofing', description='Abusing MAC-based authentication', priority='P1', status=Status.TESTED),
             Technique(name='Unauthorized Mini-Switch / Hub', description='Connecting several clients to one access port', priority='P2', status=Status.TESTED),
             Technique(name='Post-Authentication Session Hijacking', description='Abusing an already authorized session', priority='P3', status=Status.TO_IMPLEMENT),
