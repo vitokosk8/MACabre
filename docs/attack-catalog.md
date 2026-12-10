@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 21 implemented only, 27 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 22 implemented only, 26 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -168,7 +168,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 21 implemented onl
 | LAG Misconfiguration Abuse | Exploiting incorrect link aggregations | P2 | ❌ Tested, not working yet |
 | PAgP Spoofing | Spoofing proprietary negotiation | P3 | 🔨 Implemented |
 | MC-LAG / vPC Control Abuse | Manipulating multichassis redundancy | P3 | 📋 To implement |
-| G.8032 ERPS Control Spoofing | Spoofing Ethernet ring control messages | P3 | 📋 To implement |
+| G.8032 ERPS Control Spoofing | Spoofing Ethernet ring control messages | P3 | 🔨 Implemented |
 
 ### L2 Multicast & Broadcast (8)
 
