@@ -31,6 +31,17 @@ The authenticated host goes offline or is powered down. The attacker connects to
 - MACsec, which binds frames to a key.
 - Port security and monitoring of MAC changes.
 
+## Implementation
+
+- Module: `src/macabre/attacks/post_authentication_session_hijacking.py`. Sends gratuitous ARP announcements whose Ethernet and ARP sender fields are the authorized host's MAC and IP (the frame builder is reused from the gratuitous ARP module). The operator's own MAC is not used. The stop event is checked before each announcement.
+- The module does not check port authorization. The effect is read on the switch: the victim MAC's entry in the MAC table, and the port's authorization state.
+- Unit tests: `tests/test_post_authentication_session_hijacking.py` (14 tests).
+- Lab script: `scripts/lab/post_authentication_session_hijacking_lab.sh`. A Linux bridge with three ports; the authorized host sends one frame, goes quiet, and the attacker announces its identity. The lab checks that the bridge moves the victim MAC to the attacker port. Not run yet.
+
+## Lab validation
+
+Not validated. The lab proves that the bridge learns the victim MAC on the attacker port after the takeover, where it was on the victim port before. A Linux bridge has no 802.1X, so it does not show that a port stays authorized. That needs a switch with 802.1X or MAC authentication, an authorized supplicant that goes quiet, and the port's authorization state read before and after the takeover. No switch or supplicant has been tested.
+
 ## Related
 
 The other techniques in this family are listed in the [family index](README.md).
