@@ -31,6 +31,18 @@ The attacker sends continuity check messages that carry a maintenance point iden
 - Monitoring of CFM alarms.
 - Access control on the segments where CFM runs.
 
+## Implementation
+
+- Module: `src/macabre/attacks/cfm_802_1ag_spoofing.py`. Sends Continuity Check Messages (802.1ag, opcode 1): Ethernet II to 01:80:c2:00:00:3X (X = MD level), EtherType 0x8902, MD level and version 0 in the first octet, RDI and period in the flags, first TLV offset 70, sequence 0, 13-bit MEP ID, 48-octet MEG ID, 16 reserved octets, and an end TLV. The CCM is 75 octets; the first TLV starts at octet 74. Between 1 and 20 CCMs.
+- The layout of the 48-octet MEG ID (format octet 2, length octet, name, zero padding) and the reserved octets follow the module's reading of 802.1ag. The format value 2 was not checked against the standard text.
+- Only CCMs are sent. Loopback, link trace and other CFM messages are not implemented.
+- Unit tests: `tests/test_cfm_802_1ag_spoofing.py` (22 tests).
+- Lab script: `scripts/lab/cfm_802_1ag_spoofing_lab.sh`. A direct veth link; the receiver decodes the frames with its own parser. Not run yet.
+
+## Lab validation
+
+Not validated. The lab proves that the CCMs leave the attacker in the 802.1ag layout and decode with the chosen MEP ID, MEG ID and MD level. No MEP takes part, so whether a MEP reports a mismerge, an unexpected MEP or a remote defect is not tested. No MEP or switch has been tested.
+
 ## Related
 
 The other techniques in this family are listed in the [family index](README.md).
