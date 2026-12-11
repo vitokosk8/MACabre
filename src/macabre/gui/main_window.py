@@ -69,6 +69,7 @@ from macabre.gui.cfm_802_1ag_spoofing_panel import Cfm8021agSpoofingPanel
 from macabre.gui.g8032_erps_control_spoofing_panel import G8032ErpsControlSpoofingPanel
 from macabre.gui.macsec_downgrade_fail_open_panel import MacsecDowngradeFailOpenPanel
 from macabre.gui.pbb_encapsulation_abuse_panel import PbbEncapsulationAbusePanel
+from macabre.gui.profinet_dcp_spoofing_panel import ProfinetDcpSpoofingPanel
 from macabre.gui.macsec_replay_pn_abuse_panel import MacsecReplayPnAbusePanel
 from macabre.gui.macsec_sci_spoofing_panel import MacsecSciSpoofingPanel
 from macabre.gui.pagp_spoofing_panel import PagpSpoofingPanel
@@ -169,6 +170,7 @@ PANELS = {
     "MACsec Replay / PN Abuse": MacsecReplayPnAbusePanel,
     "MACsec Downgrade / Fail-Open Abuse": MacsecDowngradeFailOpenPanel,
     "802.1ah PBB Encapsulation Abuse": PbbEncapsulationAbusePanel,
+    "PROFINET DCP Spoofing": ProfinetDcpSpoofingPanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,
