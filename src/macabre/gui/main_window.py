@@ -73,6 +73,7 @@ from macabre.gui.profinet_dcp_spoofing_panel import ProfinetDcpSpoofingPanel
 from macabre.gui.profinet_dcp_identify_flooding_panel import ProfinetDcpIdentifyFloodingPanel
 from macabre.gui.ethercat_frame_injection_panel import EthercatFrameInjectionPanel
 from macabre.gui.iec61850_goose_spoofing_panel import Iec61850GooseSpoofingPanel
+from macabre.gui.hsr_prp_redundancy_abuse_panel import HsrPrpRedundancyAbusePanel
 from macabre.gui.macsec_replay_pn_abuse_panel import MacsecReplayPnAbusePanel
 from macabre.gui.macsec_sci_spoofing_panel import MacsecSciSpoofingPanel
 from macabre.gui.pagp_spoofing_panel import PagpSpoofingPanel
@@ -178,6 +179,7 @@ PANELS = {
     "EtherCAT Frame Injection": EthercatFrameInjectionPanel,
     "IEC 61850 GOOSE Spoofing": Iec61850GooseSpoofingPanel,
     "IEC 61850 GOOSE Replay": Iec61850GooseSpoofingPanel,
+    "HSR / PRP Redundancy Abuse": HsrPrpRedundancyAbusePanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,

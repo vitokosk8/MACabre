@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 31 implemented only, 17 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 32 implemented only, 16 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -218,7 +218,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 31 implemented onl
 | EtherCAT Frame Injection | Injecting industrial frames | P3 | 🔨 Implemented |
 | IEC 61850 GOOSE Spoofing | Spoofing GOOSE messages | P3 | 🔨 Implemented |
 | IEC 61850 GOOSE Replay | Replaying GOOSE messages | P3 | 🔨 Implemented |
-| HSR / PRP Redundancy Abuse | Manipulating industrial redundancy | P3 | 📋 To implement |
+| HSR / PRP Redundancy Abuse | Manipulating industrial redundancy | P3 | 🔨 Implemented |
 | PTP / IEEE 1588 Spoofing | Spoofing time synchronization | P3 | 📋 To implement |
 | PTP Grandmaster Impersonation | Impersonating the grandmaster clock | P3 | 📋 To implement |
 | 802.1AS gPTP Manipulation | Manipulating TSN time synchronization | P3 | 📋 To implement |
