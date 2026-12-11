@@ -76,6 +76,7 @@ from macabre.gui.iec61850_goose_spoofing_panel import Iec61850GooseSpoofingPanel
 from macabre.gui.hsr_prp_redundancy_abuse_panel import HsrPrpRedundancyAbusePanel
 from macabre.gui.ptp_ieee1588_spoofing_panel import PtpIeee1588SpoofingPanel
 from macabre.gui.trill_spb_control_abuse_panel import TrillSpbControlAbusePanel
+from macabre.gui.provider_ethernet_oam_abuse_panel import ProviderEthernetOamAbusePanel
 from macabre.gui.macsec_replay_pn_abuse_panel import MacsecReplayPnAbusePanel
 from macabre.gui.macsec_sci_spoofing_panel import MacsecSciSpoofingPanel
 from macabre.gui.pagp_spoofing_panel import PagpSpoofingPanel
@@ -184,6 +185,7 @@ PANELS = {
     "HSR / PRP Redundancy Abuse": HsrPrpRedundancyAbusePanel,
     "PTP / IEEE 1588 Spoofing": PtpIeee1588SpoofingPanel,
     "TRILL / SPB Control Abuse": TrillSpbControlAbusePanel,
+    "Provider Ethernet OAM Abuse": ProviderEthernetOamAbusePanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,
