@@ -30,6 +30,18 @@ The attacker records GOOSE messages and sends them again later. A receiver that 
 - Authenticated GOOSE where supported.
 - Monitoring of sequence number anomalies.
 
+## Implementation
+
+- Module: `src/macabre/attacks/iec61850_goose_spoofing.py`, replay mode. The operator provides an old state (stNum, sqNum and value), and the module sends the same frame several times. It does not capture traffic from the wire, so a replay here is a re-send of a state the operator supplies.
+- Panel: `src/macabre/gui/iec61850_goose_spoofing_panel.py`, registered in the main window under both GOOSE names.
+- Unit tests: `tests/test_iec61850_goose_spoofing.py` (25 tests). The replay tests check that the frames are byte-identical.
+- Lab: the lab in `scripts/lab/iec61850_goose_spoofing_lab.sh` runs spoof mode only. Replay mode is covered at the frame level by the unit tests, not on the wire.
+- Verified and not verified fields are the same as the spoofing page: see that page for the list.
+
+## Lab validation
+
+Not validated. The replay mode was not run on a wire in the sandbox. The unit tests show the frames are byte-identical, which is the replay behaviour the module builds. A replay that a subscriber accepts depends on its stNum and sqNum tracking, which the lab does not model. A test that proves a subscriber rejects or accepts a replay needs a real IED or a subscriber, with the primary equipment disconnected.
+
 ## Related
 
 The other techniques in this family are listed in the [family index](README.md).

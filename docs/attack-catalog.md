@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 29 implemented only, 19 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 31 implemented only, 17 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -216,8 +216,8 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 29 implemented onl
 | PROFINET DCP Spoofing | Manipulating discovery and configuration | P3 | 🔨 Implemented |
 | PROFINET DCP Identify Flooding | Flooding industrial discovery | P3 | 🔨 Implemented |
 | EtherCAT Frame Injection | Injecting industrial frames | P3 | 🔨 Implemented |
-| IEC 61850 GOOSE Spoofing | Spoofing GOOSE messages | P3 | 📋 To implement |
-| IEC 61850 GOOSE Replay | Replaying GOOSE messages | P3 | 📋 To implement |
+| IEC 61850 GOOSE Spoofing | Spoofing GOOSE messages | P3 | 🔨 Implemented |
+| IEC 61850 GOOSE Replay | Replaying GOOSE messages | P3 | 🔨 Implemented |
 | HSR / PRP Redundancy Abuse | Manipulating industrial redundancy | P3 | 📋 To implement |
 | PTP / IEEE 1588 Spoofing | Spoofing time synchronization | P3 | 📋 To implement |
 | PTP Grandmaster Impersonation | Impersonating the grandmaster clock | P3 | 📋 To implement |
