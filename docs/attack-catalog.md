@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 27 implemented only, 21 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 28 implemented only, 20 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -214,7 +214,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 27 implemented onl
 | Technique | Description | Priority | Status |
 | --- | --- | --- | --- |
 | PROFINET DCP Spoofing | Manipulating discovery and configuration | P3 | 🔨 Implemented |
-| PROFINET DCP Identify Flooding | Flooding industrial discovery | P3 | 📋 To implement |
+| PROFINET DCP Identify Flooding | Flooding industrial discovery | P3 | 🔨 Implemented |
 | EtherCAT Frame Injection | Injecting industrial frames | P3 | 📋 To implement |
 | IEC 61850 GOOSE Spoofing | Spoofing GOOSE messages | P3 | 📋 To implement |
 | IEC 61850 GOOSE Replay | Replaying GOOSE messages | P3 | 📋 To implement |
