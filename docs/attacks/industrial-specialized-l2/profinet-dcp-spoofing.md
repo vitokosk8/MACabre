@@ -31,6 +31,20 @@ The attacker sends a DCP Set that changes the name or the IP address of a device
 - Segregation of the control network.
 - Monitoring of DCP traffic.
 
+## Implementation
+
+- Module: `src/macabre/attacks/profinet_dcp_spoofing.py`. Sends unsolicited DCP Identify responses (EtherType 0x8892, FrameID 0xFEFF) with a station name, vendor ID, device ID and IPv4 address chosen by the operator. The blocks are the Device ID block (option 2, suboption 3), the station name block and the IP block.
+- Panel: `src/macabre/gui/profinet_dcp_spoofing_panel.py`, registered in the main window.
+- Unit tests: `tests/test_profinet_dcp_spoofing.py` (12 tests).
+- Lab script: `scripts/lab/profinet_dcp_spoofing_lab.sh`. Two namespaces on a veth pair; the receiver decodes the DCP header and the device and name blocks with its own parser.
+- The module does not listen for Identify requests: the responses are unsolicited.
+- Verified from sources: EtherType 0x8892; FrameIDs 0xFEFD, 0xFEFE and 0xFEFF; Identify service ID 0x05; service type 0 for request and 1 for response; the 4-octet Xid; the 2-octet response delay; the DCP data length; the Device ID block with a 6-octet length that includes the BlockInfo; the multicast Identify address 01:0e:cf:00:00:00.
+- Not verified against the standard text: the option and suboption codes for the station name (2/2) and the IP address (1/2); the response delay value to use in a response (the module sends 0); the padding of odd-length blocks (the module pads after the value).
+
+## Lab validation
+
+Not validated. The lab has not been run in the sandbox, which has no iproute2. The receiver's decoder was cross-checked against a module frame (74 octets, device ID 0x0301, station name MACabre-device). The lab proves the response layout on the wire, if run on a Linux host. It involves no DCP client or device, so it cannot show whether a client records or configures the named device.
+
 ## Related
 
 The other techniques in this family are listed in the [family index](README.md).
