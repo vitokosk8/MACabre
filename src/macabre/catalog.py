@@ -221,7 +221,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='EtherCAT Frame Injection', description='Injecting industrial frames', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='IEC 61850 GOOSE Spoofing', description='Spoofing GOOSE messages', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='IEC 61850 GOOSE Replay', description='Replaying GOOSE messages', priority='P3', status=Status.IMPLEMENTED),
-            Technique(name='HSR / PRP Redundancy Abuse', description='Manipulating industrial redundancy', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='HSR / PRP Redundancy Abuse', description='Manipulating industrial redundancy', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='PTP / IEEE 1588 Spoofing', description='Spoofing time synchronization', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='PTP Grandmaster Impersonation', description='Impersonating the grandmaster clock', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='802.1AS gPTP Manipulation', description='Manipulating TSN time synchronization', priority='P3', status=Status.TO_IMPLEMENT),
