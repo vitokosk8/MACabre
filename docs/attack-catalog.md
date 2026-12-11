@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 33 implemented only, 15 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 34 implemented only, 14 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -206,7 +206,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 33 implemented onl
 | EVPN MAC/IP Advertisement Poisoning | Fraudulent MAC/IP advertisements | P3 | 📋 To implement |
 | EVPN MAC Mobility Abuse | Mobility oscillation or spoofing | P3 | 📋 To implement |
 | VXLAN VNI / VTEP Spoofing | Spoofing overlay elements | P3 | 🧪 Tested |
-| TRILL / SPB Control Abuse | Manipulating advanced bridging control | P3 | 📋 To implement |
+| TRILL / SPB Control Abuse | Manipulating advanced bridging control | P3 | 🔨 Implemented |
 | Provider Ethernet OAM Abuse | Manipulating provider maintenance operations | P3 | 📋 To implement |
 
 ### Industrial & Specialized L2 (9)
