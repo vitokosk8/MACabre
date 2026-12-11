@@ -218,7 +218,7 @@ FAMILIES: tuple[Family, ...] = (
         techniques=(
             Technique(name='PROFINET DCP Spoofing', description='Manipulating discovery and configuration', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='PROFINET DCP Identify Flooding', description='Flooding industrial discovery', priority='P3', status=Status.IMPLEMENTED),
-            Technique(name='EtherCAT Frame Injection', description='Injecting industrial frames', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='EtherCAT Frame Injection', description='Injecting industrial frames', priority='P3', status=Status.IMPLEMENTED),
             Technique(name='IEC 61850 GOOSE Spoofing', description='Spoofing GOOSE messages', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='IEC 61850 GOOSE Replay', description='Replaying GOOSE messages', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='HSR / PRP Redundancy Abuse', description='Manipulating industrial redundancy', priority='P3', status=Status.TO_IMPLEMENT),
