@@ -15,7 +15,8 @@ SRC_B = "02:00:00:00:00:b1"
 
 def mkpdu_frame(src, mi=MI_A, mn=1, key_server=False, ckn=CKN, priority=10):
     flags = 0x80 if key_server else 0x00
-    body = bytes([1, priority, flags, 0]) + bytes.fromhex(mi) + mn.to_bytes(4, "big") + bytes(4) + bytes.fromhex(ckn)
+    basic = bytes([1, priority, flags, 0]) + bytes.fromhex(mi) + mn.to_bytes(4, "big") + bytes(4) + bytes.fromhex(ckn)
+    body = basic[:3] + bytes([len(basic) - 4]) + basic[4:]
     eapol = bytes([3, audit.EAPOL_TYPE_MKA]) + len(body).to_bytes(2, "big")
     dst = bytes.fromhex("0180c2000003")
     return dst + bytes.fromhex(src.replace(":", "")) + bytes.fromhex("888e") + eapol + body
@@ -46,6 +47,16 @@ def test_parse_ignores_other_eapol_types():
     raw = bytearray(mkpdu_frame(SRC_A))
     raw[15] = 0x01
     assert parse_mka(bytes(raw)) is None
+
+
+def test_ckn_is_bounded_by_the_basic_length_so_a_following_set_is_not_read():
+    basic = bytes([1, 10, 0, 0]) + bytes.fromhex(MI_A) + (1).to_bytes(4, "big") + bytes(4) + bytes.fromhex(CKN)
+    basic = basic[:3] + bytes([len(basic) - 4]) + basic[4:]
+    trailing = bytes([4]) + (3).to_bytes(2, "big") + b"\x00\x01\x02"
+    body = basic + trailing
+    eapol = bytes([3, audit.EAPOL_TYPE_MKA]) + len(body).to_bytes(2, "big")
+    raw = bytes.fromhex("0180c2000003") + bytes.fromhex(SRC_A.replace(":", "")) + bytes.fromhex("888e") + eapol + body
+    assert parse_mka(raw).ckn == CKN
 
 
 def test_parse_ignores_truncated_frames():

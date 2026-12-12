@@ -91,7 +91,8 @@ from scapy.all import Ether, Raw, sendp
 
 def mkpdu(src_mac, mi_hex, key_server, ckn_hex, mn):
     flags = 0x80 if key_server else 0x00
-    body = bytes([1, 10, flags, 0]) + bytes.fromhex(mi_hex) + mn.to_bytes(4, "big") + bytes(4) + bytes.fromhex(ckn_hex)
+    basic = bytes([1, 10, flags, 0]) + bytes.fromhex(mi_hex) + mn.to_bytes(4, "big") + bytes(4) + bytes.fromhex(ckn_hex)
+    body = basic[:3] + bytes([len(basic) - 4]) + basic[4:]
     eapol = bytes([3, 0x05]) + len(body).to_bytes(2, "big")
     return Ether(src=src_mac, dst="01:80:c2:00:00:03", type=0x888E) / Raw(load=eapol + body)
 
