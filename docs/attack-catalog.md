@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 36 implemented only, 12 to implement (128 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 38 implemented only, 10 to implement (128 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -187,8 +187,8 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 36 implemented onl
 
 | Technique | Description | Priority | Status |
 | --- | --- | --- | --- |
-| MKA Peer Impersonation | Impersonating MKA participants | P3 | 📋 To implement |
-| MKA Negotiation Disruption | Disrupting key agreement | P3 | 📋 To implement |
+| MKA Peer Impersonation | Impersonating MKA participants | P3 | 🔨 Implemented |
+| MKA Negotiation Disruption | Disrupting key agreement | P3 | 🔨 Implemented |
 | MACsec Replay / PN Abuse | Testing anti-replay protection and packet numbers | P3 | 🔨 Implemented |
 | MACsec Downgrade / Fail-Open Abuse | Exploiting permissive configurations | P3 | 🔨 Implemented |
 | MACsec Key Rotation Disruption | Interfering with key rotation | P3 | 📋 To implement |
