@@ -58,6 +58,8 @@ ALGO_LENGTH = 4                      # NOT verified
 CKN_OFFSET_AFTER_ALGO = MI_OFFSET + MI_LENGTH + MN_LENGTH + ALGO_LENGTH
 MN_OFFSET = MI_OFFSET + MI_LENGTH
 MIN_BASIC_LENGTH = CKN_OFFSET_AFTER_ALGO + 1
+BASIC_LENGTH_OFFSET = 3              # NOT verified: low byte of the body length (low nibble of flags is the high part)
+BASIC_LENGTH_BASE = 4               # NOT verified: the body length counts from the octet after this one
 RECENT_WINDOW = 16
 DEFAULT_FILTER = f"ether proto 0x{ETHERTYPE_EAPOL:04x}"
 PARAMETER_SET_TYPES = {1: "Live Peer List", 2: "Potential Peer List", 3: "MACsec SAK Use",
@@ -119,6 +121,10 @@ def parse_mka(data: bytes) -> MkaBasic | None:
         return None
     body = data[MKPDU_OFFSET:]
     flags = body[FLAGS_OFFSET]
+    # The Basic Parameter Set length (NOT verified) bounds the CKN, so parameter sets that follow are not read as CKN.
+    basic_end = min(len(body), BASIC_LENGTH_BASE + (((flags & 0x0F) << 8) | body[BASIC_LENGTH_OFFSET]))
+    if basic_end < CKN_OFFSET_AFTER_ALGO + 1:
+        return None
     return MkaBasic(
         source_mac=":".join(f"{b:02x}" for b in data[6:12]),
         version=body[MKA_VERSION_OFFSET],
@@ -126,7 +132,7 @@ def parse_mka(data: bytes) -> MkaBasic | None:
         key_server=bool(flags & 0x80),
         mi=body[MI_OFFSET:MI_OFFSET + MI_LENGTH].hex(),
         mn=int.from_bytes(body[MN_OFFSET:MN_OFFSET + MN_LENGTH], "big"),
-        ckn=body[CKN_OFFSET_AFTER_ALGO:].hex(),
+        ckn=body[CKN_OFFSET_AFTER_ALGO:basic_end].hex(),
     )
 
 
