@@ -14,4 +14,5 @@ Back to the [attack theory index](../README.md).
 | HSR / PRP Redundancy Abuse | P3 | [hsr-prp-redundancy-abuse](hsr-prp-redundancy-abuse.md) |
 | PTP / IEEE 1588 Spoofing | P3 | [ptp-ieee-1588-spoofing](ptp-ieee-1588-spoofing.md) |
 | PTP Grandmaster Impersonation | P3 | [ptp-grandmaster-impersonation](ptp-grandmaster-impersonation.md) |
+| PTP Grandmaster Change Audit | P3 | [ptp-grandmaster-change-audit](ptp-grandmaster-change-audit.md) |
 | 802.1AS gPTP Manipulation | P3 | [802-1as-gptp-manipulation](802-1as-gptp-manipulation.md) |
