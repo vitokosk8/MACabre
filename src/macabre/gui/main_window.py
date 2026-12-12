@@ -81,6 +81,7 @@ from macabre.gui.gptp_802_1as_audit_panel import Gptp8021AsAuditPanel
 from macabre.gui.mka_audit_panel import MkaAuditPanel
 from macabre.gui.mka_sak_rotation_audit_panel import MkaSakRotationAuditPanel
 from macabre.gui.ptp_grandmaster_change_audit_panel import PtpGrandmasterChangeAuditPanel
+from macabre.gui.evpn_route_audit_panel import EvpnRouteAuditPanel
 from macabre.gui.macsec_replay_pn_abuse_panel import MacsecReplayPnAbusePanel
 from macabre.gui.macsec_sci_spoofing_panel import MacsecSciSpoofingPanel
 from macabre.gui.pagp_spoofing_panel import PagpSpoofingPanel
@@ -195,6 +196,7 @@ PANELS = {
     "MKA Negotiation Disruption": MkaAuditPanel,
     "MACsec Key Rotation Disruption": MkaSakRotationAuditPanel,
     "PTP Grandmaster Change Audit": PtpGrandmasterChangeAuditPanel,
+    "EVPN Route Audit": EvpnRouteAuditPanel,
     "BPDU Spoofing": BpduSpoofingPanel,
     "DTP Negotiation Abuse": DtpAuditPanel,
     "MAB Bypass / MAC Spoofing": MabBypassPanel,

@@ -26,7 +26,7 @@ The Status column shows how far each technique has come in MACabre:
 - 🖥 Tested in GUI: validated by running the attack from the desktop interface.
 - ❌ Tested, not working yet: tested, and the result does not match the expected behavior.
 
-Current count: 79 tested, 0 tested in GUI, 1 not working yet, 40 implemented only, 9 to implement (129 techniques; P1: 34 of 37 tested).
+Current count: 79 tested, 0 tested in GUI, 1 not working yet, 41 implemented only, 9 to implement (130 techniques; P1: 34 of 37 tested).
 
 ## Techniques by category
 
@@ -194,7 +194,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 40 implemented onl
 | MACsec Key Rotation Disruption | Interfering with key rotation | P3 | 🔨 Implemented |
 | MACsec SCI Spoofing | Spoofing secure channel identifiers | P3 | 🔨 Implemented |
 
-### Carrier Ethernet & Data Center (10)
+### Carrier Ethernet & Data Center (11)
 
 | Technique | Description | Priority | Status |
 | --- | --- | --- | --- |
@@ -205,6 +205,7 @@ Current count: 79 tested, 0 tested in GUI, 1 not working yet, 40 implemented onl
 | 802.1ah PBB Encapsulation Abuse | Manipulating backbone encapsulation | P3 | 🔨 Implemented |
 | EVPN MAC/IP Advertisement Poisoning | Fraudulent MAC/IP advertisements | P3 | 📋 To implement |
 | EVPN MAC Mobility Abuse | Mobility oscillation or spoofing | P3 | 📋 To implement |
+| EVPN Route Audit | Passively auditing MAC/IP advertisements in a BGP capture | P3 | 🔨 Implemented |
 | VXLAN VNI / VTEP Spoofing | Spoofing overlay elements | P3 | 🧪 Tested |
 | TRILL / SPB Control Abuse | Manipulating advanced bridging control | P3 | 🔨 Implemented |
 | Provider Ethernet OAM Abuse | Manipulating provider maintenance operations | P3 | 🔨 Implemented |
