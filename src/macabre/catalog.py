@@ -210,7 +210,7 @@ FAMILIES: tuple[Family, ...] = (
             Technique(name='EVPN MAC Mobility Abuse', description='Mobility oscillation or spoofing', priority='P3', status=Status.TO_IMPLEMENT),
             Technique(name='VXLAN VNI / VTEP Spoofing', description='Spoofing overlay elements', priority='P3', status=Status.TESTED),
             Technique(name='TRILL / SPB Control Abuse', description='Manipulating advanced bridging control', priority='P3', status=Status.IMPLEMENTED),
-            Technique(name='Provider Ethernet OAM Abuse', description='Manipulating provider maintenance operations', priority='P3', status=Status.TO_IMPLEMENT),
+            Technique(name='Provider Ethernet OAM Abuse', description='Manipulating provider maintenance operations', priority='P3', status=Status.IMPLEMENTED),
         ),
     ),
     Family(
